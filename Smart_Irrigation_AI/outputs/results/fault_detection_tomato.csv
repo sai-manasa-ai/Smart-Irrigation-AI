@@ -1,0 +1,9 @@
+fault_scenario,fault_precision,fault_recall,fault_f1,fault_accuracy
+none,0.0,0.0,0.0,0.8522
+noise,0.725,0.9555,0.8242,0.7233
+spike_low,0.4248,0.9972,0.5934,0.6839
+spike_high,0.4369,0.9915,0.6044,0.7011
+stuck,0.7893,0.7732,0.7783,0.7372
+drift,0.9716,0.5333,0.6442,0.5606
+dropout,0.3852,1.0,0.5535,0.7078
+mixed,0.7476,0.8606,0.7867,0.7

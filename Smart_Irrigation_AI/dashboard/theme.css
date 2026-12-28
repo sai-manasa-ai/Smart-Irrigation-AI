@@ -1,0 +1,31 @@
+.stApp { background: #f4f7f2; }
+[data-testid="stSidebar"] { background: #142f25; color: #e8f1e8; }
+[data-testid="stSidebar"] h1, [data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3, [data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label, [data-testid="stSidebar"] [data-testid="stCaptionContainer"] p { color: #e8f1e8; }
+[data-testid="stSidebar"] [data-baseweb="select"] * { color: #17382a; }
+[data-testid="stSidebar"] input { color: #18382c; }
+[data-testid="stSidebar"] hr { border-color: #456454; }
+[data-testid="stSidebar"] [data-testid="stRadio"] label:hover { color: #b5e5c0; }
+[data-testid="stSidebar"] .brand { display: flex; align-items: center; gap: 12px; margin: 5px 0 16px; }
+[data-testid="stSidebar"] .brandmark { width: 42px; height: 42px; border-radius: 13px; display:grid;place-items:center;background:#98d5a5;color:#143426;font-size:23px }
+.brandname { font-size: 20px; font-weight: 750; line-height: 1.1; letter-spacing: -.6px; }
+.brandtag { font-size: 12px; color:#b2d4bb; margin-top:5px; }
+.block-container { padding-top: 2rem; padding-bottom: 3rem; max-width: 1240px; }
+.stApp header { background: transparent; }
+.hero { background: radial-gradient(ellipse at 96% 8%,#428260 0, transparent 48%), linear-gradient(120deg,#123d2d,#20593d);
+border-radius: 22px; padding: 32px 34px; color:#fff; margin:0 0 8px; box-shadow: 0 5px 16px #143d2512; }
+.hero h1 { margin:10px 0 8px; padding:0; color:#fff; font-size:clamp(25px,4vw,38px); letter-spacing:-1.4px; line-height:1.13; }
+.hero p { color:#d8ebdd; margin:0; max-width:670px; line-height:1.5; font-size:15px; }
+.hero .label { display:inline-block; font-size:10px; font-weight:700; letter-spacing:1.3px; color:#d3edda; border:1px solid #84b893; border-radius: 50px; padding:5px 10px; }
+.hero .meta { font-size:13px; font-weight:650; color:#c1e8cb; margin-top:15px; }
+.metric-card { background:white; padding:17px 18px; border-radius:15px; border:1px solid #dde8dd; min-height:119px; box-shadow:0 2px 4px #263b2410; }
+.metric-card .metric-label { color:#65796c; font-size:12px;font-weight:650; letter-spacing:.15px; }
+.metric-card .metric-value { font-size:31px; font-weight:780; letter-spacing:-1.1px;color:#163f2b; line-height:1.2;margin:7px 0 4px; }
+.metric-card .metric-note { color:#586f60; font-size:11px; line-height:1.4; }
+.info-panel { background:#e3f1e5; border-radius:14px; padding:16px 20px; border:1px solid #cae3cf; color:#1b4930; margin-top: 6px; }
+.info-panel.warning { background:#fff1dc; border-color:#f6d5a6; color:#794a16; }
+[data-testid="stVerticalBlockBorderWrapper"] { border-color:#dce7dd; }
+div[data-testid="stPlotlyChart"] { border:1px solid #dce7dd; border-radius:15px; overflow:hidden; background:white; }
+h2,h3 { letter-spacing:-.55px; }
+@media (max-width: 640px) { .block-container {padding:1.1rem 1rem;} .hero { padding:23px; } .metric-card { min-height:100px; } }
