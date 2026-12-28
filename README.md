@@ -1,5 +1,8 @@
 
 # 🌱 AgriSense AI – Smart Irrigation
+## 🌐 Live Demo
+
+https://agrisense-smart-irrigation.streamlit.app
 
 Sensor-Fault-Aware Reinforcement Learning for Smart Irrigation is an intelligent agricultural simulation system designed to optimize water usage and monitor crop health under unreliable sensor conditions.
 
